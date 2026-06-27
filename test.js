@@ -1,0 +1,10 @@
+print('hello');
+print('heehehehe');
+print('heeeelllo!');
+print('traackback!');
+print('welcome back!');
+print('heheheheeh');
+sum = 2 + 2;
+print('aaaa');
+print('aaaaaaaa');
+print('test');

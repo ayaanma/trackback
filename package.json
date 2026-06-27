@@ -1,0 +1,61 @@
+{
+  "name": "trackback",
+  "displayName": "Trackback",
+  "description": "Replay your code editing history.",
+  "version": "0.1.0",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": ["Other"],
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "trackback.startRecording",
+        "title": "Trackback: Start Recording This File"
+      },
+      {
+        "command": "trackback.pauseRecording",
+        "title": "Trackback: Pause Recording"
+      },
+      {
+        "command": "trackback.resumeRecording",
+        "title": "Trackback: Resume Recording"
+      },
+      {
+        "command": "trackback.stopRecording",
+        "title": "Trackback: Stop Recording"
+      },
+      {
+        "command": "trackback.toggleRecording",
+        "title": "Trackback: Toggle Recording (Start/Stop/Resume)"
+      },
+      {
+        "command": "trackback.deleteSession",
+        "title": "Trackback: Delete Recording For This File"
+      },
+      {
+        "command": "trackback.openPlayback",
+        "title": "Trackback: Open Playback"
+      },
+      {
+        "command": "trackback.markExcludedRange",
+        "title": "Trackback: Exclude Current Selection From Recording"
+      },
+      {
+        "command": "trackback.revealStoredFiles",
+        "title": "Trackback: Reveal Stored Recordings in File Explorer"
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.4.0"
+  }
+}

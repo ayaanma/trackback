@@ -1,0 +1,6 @@
+out/
+node_modules/
+*.vsix
+
+# recorded sessions
+.vscode/trackback-sessions/
